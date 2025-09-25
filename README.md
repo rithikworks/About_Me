@@ -1,5 +1,5 @@
 # About_Me
-# Hi, I'm [Your Name] 👋  
+# Hi, I'm Rithik Kumar 👋  
 🚀 Aspiring Software Engineer with a strong interest in Backend Development and Data Handling.  
 
 ## About Me  
@@ -8,5 +8,5 @@ I enjoy building real-world applications and backend systems, with experience in
 ## Projects  
 - RoboSpeaker – Python Text-to-Speech  
 
-👉 Explore all my projects in my Raspberry Pi.
+👉 Check all my projects here on my GitHub repositories!
 
